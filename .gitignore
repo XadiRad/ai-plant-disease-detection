@@ -1,0 +1,11 @@
+venv312/
+data/
+models/
+archive/
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+*.pth
+*smoke_test*
